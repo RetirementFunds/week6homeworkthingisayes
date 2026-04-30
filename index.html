@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+    <header>
+        <meta charset="UTF-8">
+        <meta name="author" content="Jakob White">
+        </header>
+        <body>
+
+            <script>
+                alert("Welcome to Jakobsoft LLC. Pay calculator")
+
+                var hourlyPay = Number(prompt("What is your hourly pay?"))
+                var hoursWorked = Number(prompt("Hours worked per week"))
+                var tax = 0.2
+                var grossPay = hourlyPay * hoursWorked
+                var samsCut = grossPay * tax
+                var netPay = grossPay - samsCut
+
+                console.log("Gross Pay: $ " + grossPay)
+                console.log("Tax: $ " + samsCut)
+                console.log("Net Pay: $ " + netPay)
+
+                alert("Gross Pay: $" + grossPay +"\n" + "Tax: $" + samsCut + "\n" + "Net pay: $" + netPay)
+
+            </script>
+        </body>
+        </html>
